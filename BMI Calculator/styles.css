@@ -1,0 +1,45 @@
+html {
+	background-color: rgb(166, 182, 255);
+	padding:10rem 20%;
+}
+
+.container {
+	background-color: rgb(77, 82, 140);
+	border-radius: 7px;
+	padding: 10rem 2em;
+}
+
+h1{
+	text-align: center;
+	font-size: 6em;
+	color: rgb(195, 199, 250);
+}
+
+h2{
+	text-align: center;
+	font-size: 4em;
+	color: #a3a7d9;
+}
+
+input, button{
+	display: block;
+	margin: 0 auto;	
+	margin-bottom: 1em;
+  background-color: #767994;
+  color: white;
+  border: none;
+  padding: 0.5em;
+  font-size: 1.2em;
+  border-radius: 5px;
+}
+
+#output-message {
+	display:none;
+}
+
+p {
+	text-align: center;
+	color: orange;
+	font-size: 2em;
+	margin-top: 2em;
+}

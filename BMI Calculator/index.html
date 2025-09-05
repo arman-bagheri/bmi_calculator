@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<link rel="stylesheet" type="text/css" href="styles.css">
+		<title>BMI Calculator</title>
+	</head>
+	<body>
+	<div class="container">
+		<h1>BMI Calculator</h1>
+		<h2>Your Name:</h2>
+		<input type="text" id="fname">
+		<h2>Your Height(cm):</h2>
+		<input type="number" id="height">
+		<h2>Your Weight(kg):</h2>
+		<input type="number" id="weight">
+		<button onclick="display()">submit</button>
+		<p id="output-message">Thanks for using my app <span id="username"></span>! Your BMI score is <span id="bmi"></span>. Goodbye.</p>
+	</div>
+	</body>
+	<script>
+		window.onload = function () {
+    document.getElementById("fname").value = "";
+    document.getElementById("height").value = "";
+    document.getElementById("weight").value = "";
+    document.getElementById("output-message").style.display = "none";
+  };
+		let bmiScore = 0;
+		let username = "";
+		let height = 0;
+		let weight = 0;
+		function display(){
+			username = document.getElementById("fname").value;
+			height = parseFloat(document.getElementById("height").value) / 100;
+			weight = parseFloat(document.getElementById("weight").value);
+			bmiScore = weight / (height * height);
+			document.getElementById("username").textContent = username;
+			document.getElementById("bmi").textContent = bmiScore.toFixed(2);
+			document.getElementById("output-message").style.display = "block";
+		}
+	</script>
+</html>
